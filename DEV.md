@@ -1,0 +1,2 @@
+- https://wayland.app/protocols/ext-foreign-toplevel-list-v1#ext_foreign_toplevel_handle_v1:event:app_id
+- https://github.com/pop-os/launcher/blob/master/plugins/src/cosmic_toplevel/toplevel_handler.rs
